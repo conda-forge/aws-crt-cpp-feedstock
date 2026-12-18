@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.44.7"
+  version: "0.44.9"
 
 package:
   name: aws-crt-cpp
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/awslabs/aws-crt-cpp/archive/v${{ version }}.tar.gz
-  sha256: 3e107a0a2769a8dc1a25219d5b4b504d10d5a38bdd4cc41f02c042b270a33642
+  sha256: ab8f5c784f604c0fe2c56322297f36d376bb3779e9f61e348f6ec5a0688129d2
   patches:
     - patches/0001-use-C-style-for-including-inttypes-in-bin-mqtt5_cana.patch
 
